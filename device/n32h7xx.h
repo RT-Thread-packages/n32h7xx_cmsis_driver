@@ -21824,9 +21824,11 @@ typedef struct
 #define XSPI_V2_MW_CTRL_MWMOD                        ((uint32_t)0x00000001U)    /* Bit[0] */
 
 /******** Bit definition for XSPI_SLAVE_EN register  ********/
-#define XSPI_V2_SLAVE_EN_SEN                         ((uint32_t)0x00000003U)    /* Bit[1:0] */
+#define XSPI_V2_SLAVE_EN_SEN                         ((uint32_t)0x00000003U)    /* Bit[3:0] */
 #define XSPI_V2_SLAVE_EN_SEN_0                       ((uint32_t)0x00000001U)    /* Bit0*/
 #define XSPI_V2_SLAVE_EN_SEN_1                       ((uint32_t)0x00000002U)    /* Bit1*/
+#define XSPI_V2_SLAVE_EN_SEN_2                       ((uint32_t)0x00000004U)    /* Bit2*/
+#define XSPI_V2_SLAVE_EN_SEN_3                       ((uint32_t)0x00000008U)    /* Bit3*/
 
 /******** Bit definition for XSPI_BAUD register  ********/
 #define XSPI_V2_BAUD_CLKDIV                          ((uint32_t)0x0000FFFEU)    /* Bit[15:1] */
